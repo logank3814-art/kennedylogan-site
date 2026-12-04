@@ -1,5 +1,5 @@
 {
- "updated": "December 4, 2026",
+ "updated": "December 4, 2026 at 1:59 PM ET",
  "featured": [
   {
    "tag": "Downtown West Palm Beach condo",
@@ -20,7 +20,7 @@
    "tag": "Jupiter Farms acreage",
    "price": "$1,345,000",
    "addr": "13815 182nd Court N",
-   "city": "Jupiter Farms, Jupiter, FL 33478",
+   "city": "Jupiter, FL 33478",
    "specs": [
     "5.66 acres",
     "Pond",
@@ -51,7 +51,7 @@
    "icon": "house",
    "status": "",
    "slug": "2900-ne-8th-avenue-boca-raton-fl-us-33431-b26096621",
-   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26096621/-3358084660231064471.jpg"
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26096621/843739503293630398.jpg"
   },
   {
    "addr": "3433 Harbor Road N",
@@ -111,7 +111,7 @@
    "icon": "house",
    "status": "Pending",
    "slug": "271-carina-drive-jupiter-fl-us-33478-b26082569",
-   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26082569/-2024391567020917577.jpg"
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26082569/-6957727287375282761.jpg"
   },
   {
    "addr": "4528 SW Fenwick Lane",
@@ -206,25 +206,25 @@
   {
    "addr": "4501 S Ocean Boulevard #F3",
    "city": "Lantana, FL 33480",
-   "price": "$295,000",
+   "price": "$279,900",
    "details": "2 bd · 2 ba · 924 sq ft",
    "icon": "condo",
    "status": "",
    "slug": "4501-s-ocean-boulevard-f3-lantana-fl-us-33480-b26064971",
-   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26064971/-682969283243621203.jpg"
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26064971/-3279253738587459154.jpg"
   },
   {
    "addr": "1805 Palm Beach Trace Drive",
    "city": "Royal Palm Beach, FL 33411",
    "price": "$239,900",
    "details": "2 bd · 2 ba · 1,201 sq ft",
-   "icon": "condo",
+   "icon": "house",
    "status": "",
    "slug": "1805-palm-beach-trace-drive-royal-palm-beach-fl-us-33411-b26093687",
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26093687/-4458813678897302525.jpg"
   },
   {
-   "addr": "109 Paradise Harbour Blvd #307",
+   "addr": "109 Paradise Harbour Boulevard #307",
    "city": "North Palm Beach, FL 33408",
    "price": "$229,000",
    "details": "1 bd · 1 ba · 855 sq ft",
@@ -256,6 +256,26 @@
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26060875/-5949952102646293197.jpg"
   },
   {
+   "addr": "139 Sunrise Avenue #1090",
+   "city": "Palm Beach, FL 33480",
+   "price": "$13,500/mo",
+   "details": "2 bd · 2 ba · 990 sq ft",
+   "icon": "condo",
+   "status": "Pending",
+   "slug": "139-sunrise-avenue-1090-palm-beach-fl-us-33480-b26076301",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26076301/-4851399214623598746.jpg"
+  },
+  {
+   "addr": "5460 N Ocean Drive #3B",
+   "city": "Riviera Beach, FL 33404",
+   "price": "$7,500/mo",
+   "details": "2 bd · 2 ba · 1,424 sq ft",
+   "icon": "condo",
+   "status": "Under contract",
+   "slug": "5460-n-ocean-drive-3b-singer-island-fl-us-33404-b26076649",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26076649/-8724244054531746831.jpg"
+  },
+  {
    "addr": "12534 Triumph Lane",
    "city": "Palm Beach Gardens, FL 33412",
    "price": "$6,800/mo",
@@ -266,7 +286,17 @@
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26063787/5506007906573561678.jpg"
   },
   {
-   "addr": "942 Oak Harbour Drive",
+   "addr": "803 Clubhouse Circle",
+   "city": "Jupiter, FL 33477",
+   "price": "$6,800/mo",
+   "details": "2 bd · 2 ba · 1,280 sq ft",
+   "icon": "house",
+   "status": "Pending",
+   "slug": "803-clubhouse-circle-jupiter-fl-us-33477-b26052183",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26052183/-3120815734331678857.jpg"
+  },
+  {
+   "addr": "942 Oak Harbour Drive #942",
    "city": "Juno Beach, FL 33408",
    "price": "$6,000/mo",
    "details": "2 bd · 2 ba · 1,430 sq ft",
@@ -274,6 +304,26 @@
    "status": "",
    "slug": "942-oak-harbour-drive-942-juno-beach-fl-us-33408-b26099135",
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26099135/3380683624010692514.jpg"
+  },
+  {
+   "addr": "1001 Seafarer Circle #405",
+   "city": "Jupiter, FL 33477",
+   "price": "$5,500/mo",
+   "details": "2 bd · 2 ba · 1,385 sq ft",
+   "icon": "condo",
+   "status": "Pending",
+   "slug": "1001-seafarer-circle-405-jupiter-fl-us-33477-b26094939",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26094939/-1106895658340698972.jpg"
+  },
+  {
+   "addr": "814 S Bay Colony Dr Drive S",
+   "city": "Juno Beach, FL 33408",
+   "price": "$5,000/mo",
+   "details": "2 bd · 2 ba · 1,275 sq ft",
+   "icon": "house",
+   "status": "Pending",
+   "slug": "814-s-bay-colony-dr-drive-s-juno-beach-fl-us-33408-b26012615",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26012615/1870880545759226449.jpg"
   },
   {
    "addr": "755 Saturn Street #D205",
@@ -303,7 +353,7 @@
    "icon": "condo",
    "status": "",
    "slug": "1200-town-center-drive-412-jupiter-fl-us-33458-b26105756",
-   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26105756/1079299285531732190.jpg"
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26105756/-5119214931216025337.jpg"
   },
   {
    "addr": "1203 Town Center Drive #201",
