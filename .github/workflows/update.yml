@@ -1,0 +1,52 @@
+name: Update listings
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch:          # lets you run it any time from the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh listings from meyerlucas.com
+        run: python update_listings.py
+
+      - name: Save changes
+        run: |
+          if [ -n "$(git status --porcelain listings.json)" ]; then
+            git config user.name "listings-bot"
+            git config user.email "listings-bot@users.noreply.github.com"
+            git add listings.json
+            git commit -m "Update listings"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
