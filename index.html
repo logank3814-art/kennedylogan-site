@@ -94,11 +94,25 @@ h2{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:400;font-size:28px;l
 .mosaic.two .cap b{font-size:20px}.mosaic.two .cap span{font-size:13px}
 .tag{position:absolute;top:7px;left:7px;z-index:1;background:rgba(255,255,255,.92);color:var(--ink);font-size:10px;font-weight:500;padding:2px 7px;border-radius:999px}
 .hint{text-align:center;color:var(--soft);font-size:14px;margin:-12px 0 18px}
+#sgrid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.soldtile{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;padding:18px 12px;aspect-ratio:auto;min-height:150px;background:linear-gradient(160deg,#3d3d3d,#1d1d1d)}
+.soldtile::after{display:none}
+.soldtile .big{font-family:Oswald,"Arial Narrow",sans-serif;font-size:22px;letter-spacing:.14em}
+.soldtile .p{font-family:Oswald,"Arial Narrow",sans-serif;font-size:18px}
+.soldtile .a{font-size:13px;color:#ddd;line-height:1.35}
+.side{display:block;font-size:12px;color:#cfcfcf;margin-top:4px}
+.mosaic.two .soldtile .big{font-size:28px}.mosaic.two .soldtile .p{font-size:22px}.mosaic.two .soldtile .a,.mosaic.two .side{font-size:13px}
 </style>
 <section class="col" id="featured">
   <h2>My Featured Listings</h2>
   <p class="hint">Tap any home for photos and details</p>
   <div class="mosaic" id="fgrid"></div>
+  <hr class="rule">
+</section>
+<section class="col" id="sold" hidden>
+  <h2>Recently Sold</h2>
+  <p class="hint">Homes I helped my clients buy and sell</p>
+  <div class="mosaic" id="sgrid"></div>
   <hr class="rule">
 </section>
 
@@ -161,6 +175,18 @@ fetch('listings.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   fgrid.classList.toggle('two',d.featured.length%3!==0&&d.featured.length<5);
   fgrid.innerHTML=d.featured.map(tile).join('');pick(cur);
 }).catch(()=>{lgrid.innerHTML='<p class="note" style="grid-column:1/-1;padding:24px">Listings could not load. See meyerlucas.com.</p>'});
+const mon=d=>{const p=String(d||'').split('-');return p.length>1?new Date(+p[0],+p[1]-1,1).toLocaleString('en-US',{month:'short',year:'numeric'}):''};
+fetch('sold.json',{cache:'no-store'}).then(r=>r.json()).then(S=>{
+  if(!Array.isArray(S)||!S.length)return;
+  const g=document.getElementById('sgrid');
+  g.innerHTML=S.map(x=>{
+    const inner=x.photo?`<img src="${esc(x.photo)}" alt="${esc(x.addr)}" loading="lazy" width="300" height="300" referrerpolicy="no-referrer"><span class="tag">Sold ${esc(mon(x.closed))}</span><span class="cap"><b>${esc(x.price)}</b><span>${street(x.addr)}</span><span class="side">${esc(x.side)}</span></span>`
+      :`<span class="big">SOLD</span><span class="p">${esc(x.price)}</span><span class="a">${esc(x.addr)}</span><span class="a">${esc(String(x.city||'').replace(/ \d{5}$/,''))}</span><span class="side">${esc(x.side)} · ${esc(mon(x.closed))}</span>`;
+    const cls='tile'+(x.photo?'':' soldtile');
+    return x.slug?`<a class="${cls}" href="${ML+esc(x.slug)}">${inner}</a>`:`<div class="${cls}">${inner}</div>`;
+  }).join('');
+  document.getElementById('sold').hidden=false;
+}).catch(()=>{});
 }
 </script>
 </body>
