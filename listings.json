@@ -1,0 +1,349 @@
+{
+ "updated": "December 4, 2026",
+ "featured": [
+  {
+   "tag": "Downtown West Palm Beach condo",
+   "price": "$715,000",
+   "addr": "720 S Sapodilla Avenue #204",
+   "city": "West Palm Beach, FL 33401",
+   "specs": [
+    "2 beds",
+    "2 baths",
+    "1,140 sq ft"
+   ],
+   "desc": "Walkable downtown living in the Courtyards in CityPlace, steps from shops, dining and the Brightline station.",
+   "status": "",
+   "slug": "720-s-sapodilla-avenue-204-west-palm-beach-fl-us-33401-b26080659",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26080659/-3956377257638846223.jpg"
+  },
+  {
+   "tag": "Jupiter Farms acreage",
+   "price": "$1,345,000",
+   "addr": "13815 182nd Court N",
+   "city": "Jupiter Farms, Jupiter, FL 33478",
+   "specs": [
+    "5.66 acres",
+    "Pond",
+    "Zoned AR"
+   ],
+   "desc": "Fully fenced, mostly cleared land with a pond just under an acre, ready for a custom estate or horses.",
+   "status": "",
+   "slug": "13815-182nd-court-n-farms-jupiter-fl-us-33478-b26072865",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26072865/212086085520847728.jpg"
+  }
+ ],
+ "sale": [
+  {
+   "addr": "613 S Beach Road",
+   "city": "Jupiter, FL 33469",
+   "price": "$19,990,000",
+   "details": "6 bd · 7 ba · 5,829 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "613-s-beach-road-jupiter-fl-us-33469-r11125711",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11125711/5616340728725024143.jpg"
+  },
+  {
+   "addr": "2900 NE 8th Avenue",
+   "city": "Boca Raton, FL 33431",
+   "price": "$11,499,000",
+   "details": "7 bd · 9 ba · 7,102 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "2900-ne-8th-avenue-boca-raton-fl-us-33431-b26096621",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26096621/-3358084660231064471.jpg"
+  },
+  {
+   "addr": "3433 Harbor Road N",
+   "city": "Jupiter, FL 33469",
+   "price": "$8,200,000",
+   "details": "4 bd · 6 ba · 4,458 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "3433-harbor-road-n-jupiter-fl-us-33469-b26079391",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26079391/-2902676256401502687.jpg"
+  },
+  {
+   "addr": "9999 NE 120th Street",
+   "city": "Okeechobee, FL 34972",
+   "price": "$2,750,000",
+   "details": "4 bd · 4 ba · 3,400 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "9999-ne-120th-street-okeechobee-fl-us-34972-b26057881",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26057881/3539777316393305456.jpg"
+  },
+  {
+   "addr": "0 S Kanner Highway",
+   "city": "Stuart, FL 34994",
+   "price": "$1,895,000",
+   "details": "Land",
+   "icon": "land",
+   "status": "",
+   "slug": "0-s-kanner-highway-stuart-fl-us-34994-r11157240",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11157240/-7469768898312327784.jpg"
+  },
+  {
+   "addr": "18274 SE Ridgeview Drive",
+   "city": "Jupiter, FL 33469",
+   "price": "$1,799,999",
+   "details": "5 bd · 5 ba · 3,393 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "18274-se-ridgeview-drive-jupiter-fl-us-33469-b26091938",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26091938/-3469055900986310811.jpg"
+  },
+  {
+   "addr": "2507 N Ocean Drive",
+   "city": "Hutchinson Island, FL 34949",
+   "price": "$1,690,000",
+   "details": "8 ba · 4,396 sq ft",
+   "icon": "house",
+   "status": "Under contract",
+   "slug": "2507-n-ocean-drive-hutchinson-island-fl-34949-r11016392",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11016392/8424126513510637773.jpg"
+  },
+  {
+   "addr": "271 Carina Drive",
+   "city": "Jupiter, FL 33478",
+   "price": "$1,578,000",
+   "details": "3 bd · 4 ba · 2,716 sq ft",
+   "icon": "house",
+   "status": "Pending",
+   "slug": "271-carina-drive-jupiter-fl-us-33478-b26082569",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26082569/-2024391567020917577.jpg"
+  },
+  {
+   "addr": "4528 SW Fenwick Lane",
+   "city": "Palm City, FL 34990",
+   "price": "$1,175,000",
+   "details": "4 bd · 4 ba · 3,753 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "4528-sw-fenwick-lane-palm-city-fl-us-34990-b26005576",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26005576/-3410602771923149642.jpg"
+  },
+  {
+   "addr": "1125 Old Dixie Highway 4&5",
+   "city": "Lake Park, FL 33403",
+   "price": "$950,000",
+   "details": "Commercial",
+   "icon": "shop",
+   "status": "",
+   "slug": "1125-old-dixie-highway-4-5-lake-park-fl-us-33403-r11092679",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11092679/4188257745114482363.jpg"
+  },
+  {
+   "addr": "2650 Lake Shore Drive #2403",
+   "city": "Riviera Beach, FL 33404",
+   "price": "$824,900",
+   "details": "3 bd · 3 ba · 1,803 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "2650-lake-shore-drive-2403-riviera-beach-fl-33404-r11034184",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11034184/7963738212904116473.jpg"
+  },
+  {
+   "addr": "1 Windsor Road W",
+   "city": "Jupiter, FL 33469",
+   "price": "$749,000",
+   "details": "3 bd · 2 ba · 1,476 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "1-windsor-road-w-jupiter-fl-us-33469-b26065011",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26065011/-5309271124453936264.jpg"
+  },
+  {
+   "addr": "117 Atwell Drive",
+   "city": "West Palm Beach, FL 33411",
+   "price": "$619,000",
+   "details": "3 bd · 3 ba · 2,411 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "117-atwell-drive-west-palm-beach-fl-us-33411-b26096956",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26096956/-2988032567929280443.jpg"
+  },
+  {
+   "addr": "5521 Parker Avenue",
+   "city": "West Palm Beach, FL 33405",
+   "price": "$600,000",
+   "details": "3 bd · 2 ba · 1,204 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "5521-parker-avenue-west-palm-beach-fl-us-33405-b26088823",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26088823/-6120822500692255088.jpg"
+  },
+  {
+   "addr": "4750 S Ocean Boulevard #912",
+   "city": "Highland Beach, FL 33487",
+   "price": "$530,000",
+   "details": "1 bd · 2 ba · 1,009 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "4750-s-ocean-boulevard-912-highland-beach-fl-us-33487-b26070810",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26070810/-4499911536962616413.jpg"
+  },
+  {
+   "addr": "210 2nd Court",
+   "city": "Palm Beach Gardens, FL 33410",
+   "price": "$349,000",
+   "details": "2 bd · 3 ba · 1,236 sq ft",
+   "icon": "house",
+   "status": "Under contract",
+   "slug": "210-2nd-court-palm-beach-gardens-fl-us-33410-b26093935",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26093935/4939571578824170579.jpg"
+  },
+  {
+   "addr": "10808 SE Sea Pines Circle",
+   "city": "Hobe Sound, FL 33455",
+   "price": "$319,900",
+   "details": "2 bd · 2 ba · 1,299 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "10808-se-sea-pines-circle-hobe-sound-fl-us-33455-b26097984",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26097984/-8321341261274192974.jpg"
+  },
+  {
+   "addr": "4501 S Ocean Boulevard #F3",
+   "city": "Lantana, FL 33480",
+   "price": "$295,000",
+   "details": "2 bd · 2 ba · 924 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "4501-s-ocean-boulevard-f3-lantana-fl-us-33480-b26064971",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26064971/-682969283243621203.jpg"
+  },
+  {
+   "addr": "1805 Palm Beach Trace Drive",
+   "city": "Royal Palm Beach, FL 33411",
+   "price": "$239,900",
+   "details": "2 bd · 2 ba · 1,201 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "1805-palm-beach-trace-drive-royal-palm-beach-fl-us-33411-b26093687",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26093687/-4458813678897302525.jpg"
+  },
+  {
+   "addr": "109 Paradise Harbour Blvd #307",
+   "city": "North Palm Beach, FL 33408",
+   "price": "$229,000",
+   "details": "1 bd · 1 ba · 855 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "109-paradise-harbour-boulevard-307-north-palm-beach-fl-us-33408-b26099529",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26099529/-7544092184103811277.jpg"
+  }
+ ],
+ "lease": [
+  {
+   "addr": "2050 S Highway A1A #5",
+   "city": "Jupiter, FL 33477",
+   "price": "$25,000/mo",
+   "details": "3 bd · 3 ba · 4,306 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "2050-s-highway-a1a-5-jupiter-fl-us-33477-b26069760",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26069760/3481640701595809463.jpg"
+  },
+  {
+   "addr": "100 S Beach Road",
+   "city": "Jupiter, FL 33469",
+   "price": "$17,500/mo",
+   "details": "3 bd · 2 ba · 2,181 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "100-s-beach-road-jupiter-fl-us-33469-b26060875",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26060875/-5949952102646293197.jpg"
+  },
+  {
+   "addr": "12534 Triumph Lane",
+   "city": "Palm Beach Gardens, FL 33412",
+   "price": "$6,800/mo",
+   "details": "4 bd · 4 ba · 2,716 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "12534-triumph-lane-palm-beach-gardens-fl-us-33412-b26063787",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26063787/5506007906573561678.jpg"
+  },
+  {
+   "addr": "942 Oak Harbour Drive",
+   "city": "Juno Beach, FL 33408",
+   "price": "$6,000/mo",
+   "details": "2 bd · 2 ba · 1,430 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "942-oak-harbour-drive-942-juno-beach-fl-us-33408-b26099135",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26099135/3380683624010692514.jpg"
+  },
+  {
+   "addr": "755 Saturn Street #D205",
+   "city": "Jupiter, FL 33477",
+   "price": "$4,700/mo",
+   "details": "2 bd · 2 ba · 1,063 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "755-saturn-d205-street-d205-jupiter-fl-us-33477-r11127190",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11127190/-8793264746596884558.jpg"
+  },
+  {
+   "addr": "1200 Town Center Drive #225",
+   "city": "Jupiter, FL 33458",
+   "price": "$4,500/mo",
+   "details": "2 bd · 1 ba · 968 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "1200-town-center-drive-225-jupiter-fl-us-33458-b26048590",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26048590/-5111556589073548178.jpg"
+  },
+  {
+   "addr": "1200 Town Center Drive #412",
+   "city": "Jupiter, FL 33458",
+   "price": "$3,500/mo",
+   "details": "1 bd · 1 ba · 719 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "1200-town-center-drive-412-jupiter-fl-us-33458-b26105756",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26105756/1079299285531732190.jpg"
+  },
+  {
+   "addr": "1203 Town Center Drive #201",
+   "city": "Jupiter, FL 33458",
+   "price": "$3,500/mo",
+   "details": "2 bd · 2 ba · 1,131 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "1203-town-center-drive-201-jupiter-fl-us-33458-b26092289",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26092289/7435671580919425105.jpg"
+  },
+  {
+   "addr": "217 Old English Drive",
+   "city": "Jupiter, FL 33458",
+   "price": "$2,260/mo",
+   "details": "2 bd · 1 ba · 810 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "217-old-english-drive-jupiter-fl-us-33458-b26087459",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26087459/8123782834682182797.jpg"
+  },
+  {
+   "addr": "1928 Service Road",
+   "city": "North Palm Beach, FL 33408",
+   "price": "$2,190/mo",
+   "details": "2 bd · 1 ba · 903 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "1928-service-road-north-palm-beach-fl-us-33408-b26104055",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26104055/8591554743001718769.jpg"
+  },
+  {
+   "addr": "447 27th Street",
+   "city": "West Palm Beach, FL 33407",
+   "price": "$2,000/mo",
+   "details": "1 bd · 1 ba · 528 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "447-27th-street-west-palm-beach-fl-us-33407-b26068322",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26068322/-2347085454897675245.jpg"
+  }
+ ]
+}
