@@ -13,6 +13,8 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 SITE = "https://www.meyerlucas.com/"
+DETAIL = "https://meyerlucas.com/properties/"
+SOLD_FILE = "sold.json"  # Kennedy's own closed sales (her listings that sell are added automatically)
 RMA = "https://www.ratemyagent.com/real-estate-agent/kennedy-logan-b1tero/sales"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"}
 
@@ -57,6 +59,16 @@ def tidy_addr(a):
         elif w.isupper() and len(w) > 2 and not any(c.isdigit() for c in w) and w not in ("A1A",): w = w.capitalize()
         words.append(w)
     return " ".join(words), city
+
+def detail_status(slug):
+    """Status, sold date and price from a Meyer Lucas listing page."""
+    try:
+        p = get(DETAIL + slug)
+    except Exception:
+        return None, None, None
+    val = lambda title: first(rf'copy__title">\s*{title}\s*</div>\s*<div class="[^"]*copy__value">(.*?)</div>', p)
+    price = first(r'class="[^"]*price[^"]*"[^>]*>\s*(\$[\d,]+)', p)
+    return val("Property Status"), val("Date Sold"), price
 
 def parse_cards(page):
     cards = {}
@@ -145,14 +157,39 @@ def main():
     lease.sort(key=lambda r: money(r["price"]), reverse=True)
 
     et = datetime.now(ZoneInfo("America/New_York"))
-    data = {"updated": et.strftime("%B %-d, %Y at %-I:%M %p ET"), "featured": featured, "sale": sale, "lease": lease}
     try:
         old = json.load(open("listings.json"))
-        if {k: old.get(k) for k in ("featured", "sale", "lease")} == {k: data[k] for k in ("featured", "sale", "lease")}:
-            print("No changes.")
-            return 0
     except Exception:
-        pass
+        old = {}
+
+    # When one of Kennedy's featured listings leaves the site and its page says Sold, add it to her sold list.
+    try:
+        sold = json.load(open(SOLD_FILE))
+    except Exception:
+        sold = []
+    before = json.dumps(sold, sort_keys=True)
+    active = {l["slug"] for l in listings}
+    known = {x.get("slug") for x in sold if x.get("slug")}
+    for f in old.get("featured", []):
+        if f["slug"] in active or f["slug"] in known:
+            continue
+        st, ds, pr = detail_status(f["slug"])
+        if st and "sold" in st.lower():
+            try:
+                closed = datetime.strptime(ds, "%B %d, %Y").strftime("%Y-%m-%d")
+            except Exception:
+                closed = et.strftime("%Y-%m-%d")
+            sold.append({"addr": f["addr"], "city": f["city"], "price": pr or f["price"], "closed": closed,
+                         "side": "Represented the seller", "photo": f["photo"], "slug": f["slug"]})
+            print(f"Moved to Recently Sold: {f['addr']}")
+    sold.sort(key=lambda x: x.get("closed", ""), reverse=True)
+    if json.dumps(sold, sort_keys=True) != before:
+        json.dump(sold, open(SOLD_FILE, "w"), ensure_ascii=False, indent=1)
+
+    data = {"updated": et.strftime("%B %-d, %Y at %-I:%M %p ET"), "featured": featured, "sale": sale, "lease": lease}
+    if {k: old.get(k) for k in ("featured", "sale", "lease")} == {k: data[k] for k in ("featured", "sale", "lease")}:
+        print("No changes.")
+        return 0
     json.dump(data, open("listings.json", "w"), ensure_ascii=False, indent=1)
     print(f"Updated: {len(featured)} featured, {len(sale)} for sale, {len(lease)} for lease.")
     return 0
