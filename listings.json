@@ -1,5 +1,5 @@
 {
- "updated": "December 17, 2026 at 12:45 PM ET",
+ "updated": "December 18, 2026 at 12:43 PM ET",
  "featured": [
   {
    "tag": "Downtown West Palm Beach condo",
@@ -94,6 +94,16 @@
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26091938/-3469055900986310811.jpg"
   },
   {
+   "addr": "2 Water Club Way #603",
+   "city": "North Palm Beach, FL 33408",
+   "price": "$1,799,999",
+   "details": "2 bd · 3 ba · 1,850 sq ft",
+   "icon": "condo",
+   "status": "",
+   "slug": "2-water-club-way-603-north-palm-beach-fl-us-33408-b26073401",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26073401/-5421623054948547396.jpg"
+  },
+  {
    "addr": "2507 N Ocean Drive",
    "city": "Hutchinson Island, FL 34949",
    "price": "$1,690,000",
@@ -124,16 +134,6 @@
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26005576/8276113346451195677.jpg"
   },
   {
-   "addr": "1125 Old Dixie Highway 4&5",
-   "city": "Lake Park, FL 33403",
-   "price": "$950,000",
-   "details": "Commercial",
-   "icon": "shop",
-   "status": "",
-   "slug": "1125-old-dixie-highway-4-5-lake-park-fl-us-33403-r11092679",
-   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11092679/4188257745114482363.jpg"
-  },
-  {
    "addr": "2650 Lake Shore Drive #2403",
    "city": "Riviera Beach, FL 33404",
    "price": "$824,900",
@@ -142,6 +142,16 @@
    "status": "",
    "slug": "2650-lake-shore-drive-2403-riviera-beach-fl-33404-r11034184",
    "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11034184/7963738212904116473.jpg"
+  },
+  {
+   "addr": "405 Highwood Circle",
+   "city": "Jupiter, FL 33458",
+   "price": "$789,000",
+   "details": "3 bd · 2 ba · 1,497 sq ft",
+   "icon": "house",
+   "status": "",
+   "slug": "405-highwood-circle-jupiter-fl-us-33458-b26107109",
+   "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/B26107109/-5701616900536403727.jpg"
   },
   {
    "addr": "1 Windsor Road W",
