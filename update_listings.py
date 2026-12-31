@@ -180,7 +180,7 @@ def main():
             except Exception:
                 closed = et.strftime("%Y-%m-%d")
             sold.append({"addr": f["addr"], "city": f["city"], "price": pr or f["price"], "closed": closed,
-                         "side": "Represented the seller", "photo": f["photo"], "slug": f["slug"]})
+                         "side": "Represented seller", "photo": f["photo"], "slug": f["slug"]})
             print(f"Moved to Recently Sold: {f['addr']}")
     sold.sort(key=lambda x: x.get("closed", ""), reverse=True)
     if json.dumps(sold, sort_keys=True) != before:
