@@ -94,13 +94,14 @@ h2{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:400;font-size:28px;l
 .mosaic.two .cap b{font-size:20px}.mosaic.two .cap span{font-size:13px}
 .tag{position:absolute;top:7px;left:7px;z-index:1;background:rgba(255,255,255,.92);color:var(--ink);font-size:10px;font-weight:500;padding:2px 7px;border-radius:999px}
 .hint{text-align:center;color:var(--soft);font-size:14px;margin:-12px 0 18px}
-#sgrid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+#sgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .soldtile{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;padding:18px 12px;aspect-ratio:auto;min-height:150px;background:linear-gradient(160deg,#3d3d3d,#1d1d1d)}
 .soldtile::after{display:none}
 .soldtile .big{font-family:Oswald,"Arial Narrow",sans-serif;font-size:22px;letter-spacing:.14em}
 .soldtile .p{font-family:Oswald,"Arial Narrow",sans-serif;font-size:18px}
 .soldtile .a{font-size:13px;color:#ddd;line-height:1.35}
 .side{display:block;font-size:12px;color:#cfcfcf;margin-top:4px}
+@media (max-width:520px){.soldtile{padding:10px 6px}.soldtile .big{font-size:17px}.soldtile .a,.side{font-size:11px}}
 .mosaic.two .soldtile .big{font-size:28px}.mosaic.two .soldtile .p{font-size:22px}.mosaic.two .soldtile .a,.mosaic.two .side{font-size:13px}
 </style>
 <section class="col" id="featured">
