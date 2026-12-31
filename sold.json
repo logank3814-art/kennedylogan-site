@@ -1,4 +1,6 @@
 [
+ {"addr": "417 SW 1st Avenue", "city": "Boynton Beach, FL 33435", "price": "$605,000", "closed": "2026-12-30", "side": "Represented the buyer", "photo": "", "slug": ""},
+ {"addr": "12078 165th Road N", "city": "Jupiter, FL 33478", "price": "$700,000", "closed": "2026-12-10", "side": "Represented the buyer", "photo": "", "slug": ""},
  {"addr": "15 Via Carrara", "city": "Palm Beach Gardens, FL 33418", "price": "$485,000", "closed": "2026-06-12", "side": "Represented the buyer", "photo": "", "slug": ""},
  {"addr": "610 Clematis Street #305", "city": "West Palm Beach, FL 33401", "price": "$415,000", "closed": "2026-04-15", "side": "Represented the buyer", "photo": "", "slug": ""},
  {"addr": "2805 Cuyahoga Lane", "city": "West Palm Beach, FL 33409", "price": "$708,000", "closed": "2026-03-12", "side": "Represented the seller", "photo": "https://dlajgvw9htjpb.cloudfront.net/cms/10db9097-195d-47a7-a18d-604641b38b92/R11158155/1929753271428458841.jpg", "slug": "2805-cuyahoga-lane-west-palm-beach-fl-us-33409-r11158155"}
