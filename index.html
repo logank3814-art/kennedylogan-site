@@ -180,7 +180,7 @@ fetch('sold.json',{cache:'no-store'}).then(r=>r.json()).then(S=>{
   if(!Array.isArray(S)||!S.length)return;
   const g=document.getElementById('sgrid');
   g.innerHTML=S.map(x=>{
-    const inner=x.photo?`<img src="${esc(x.photo)}" alt="${esc(x.addr)}" loading="lazy" width="300" height="300" referrerpolicy="no-referrer"><span class="tag">Sold ${esc(mon(x.closed))}</span><span class="cap"><b>${esc(x.price)}</b><span>${street(x.addr)}</span><span class="side">${esc(x.side)}</span></span>`
+    const inner=x.photo?`<img src="${esc(x.photo)}" alt="${esc(x.addr)}" loading="lazy" width="300" height="300" referrerpolicy="no-referrer"><span class="tag">Sold ${esc(mon(x.closed))}</span><span class="cap"><b>${esc(x.price)}</b><span>${street(x.addr)}</span><span class="side">${esc(x.side)}</span>${x.credit?`<span>${esc(x.credit)}</span>`:''}</span>`
       :`<span class="big">SOLD</span><span class="p">${esc(x.price)}</span><span class="a">${esc(x.addr)}</span><span class="a">${esc(String(x.city||'').replace(/ \d{5}$/,''))}</span><span class="side">${esc(x.side)} · ${esc(mon(x.closed))}</span>`;
     const cls='tile'+(x.photo?'':' soldtile');
     return x.slug?`<a class="${cls}" href="${ML+esc(x.slug)}">${inner}</a>`:`<div class="${cls}">${inner}</div>`;
